@@ -43,11 +43,11 @@ The workflow, SQL, and JavaScript code are not included in this repository. This
 
 ![CRM customer lookup](01-customer-lookup.png.png)
 
-![CRM grouped analytics](02-grouped-analytics.png.png)
+![CRM active customers](02-active-customers.png.png)
 
-![CRM fallback handling](03-fallback-handling.png.png)
+![CRM plan analytics](03-plan-analytics.png.png)
 
-![CRM workflow screenshot](Screenshot%202026-11-23%20194028.png)
+![CRM support ticket analytics](04-support-ticket-analytics.png.png)
 
 ## Author
 
