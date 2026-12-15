@@ -41,13 +41,13 @@ The workflow, SQL, and JavaScript code are not included in this repository. This
 
 ## Screenshots
 
-![CRM workflow overview](01-crm-workflow-overview.png.png)
+![CRM customer lookup](01-customer-lookup.png.png)
+
+![CRM grouped analytics](02-grouped-analytics.png.png)
+
+![CRM fallback handling](03-fallback-handling.png.png)
 
 ![CRM workflow screenshot](Screenshot%202026-11-23%20194028.png)
-
-![CRM query example](crm3.png.png)
-
-![CRM query example](crm4.png.png)
 
 ## Author
 
