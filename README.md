@@ -1,10 +1,10 @@
-# Aetherflow AI CRM Intelligence & Automation Platform
+# AetherFlow AI CRM Intelligence & Automation Platform
 
 An AI-powered CRM intelligence prototype built using **n8n, PostgreSQL, Google Gemini, JavaScript, and Docker**.
 
 ## Project Overview
 
-Aetherflow enables users to retrieve customer information and analyze CRM records by asking natural-language questions.
+AetherFlow enables users to retrieve customer information and analyze CRM records by asking natural-language questions.
 
 The system uses AI to classify questions, generate controlled SQL queries, retrieve database records, and present understandable answers.
 
@@ -29,17 +29,31 @@ The system uses AI to classify questions, generate controlled SQL queries, retri
 
 ## Dataset
 
-The project was tested with **5 million synthetic CRM records**, including:
-
-- 1 million customers
-- 1 million subscriptions
-- 1 million payments
-- 2 million support tickets
+The project was tested with synthetic CRM records covering customers, subscriptions, payments, and support tickets.
 
 ## Project Status
 
-Working local portfolio prototype. Not production-ready. Authentication, role-based access control, and policy retrieval are not implemented.
+Working local portfolio prototype. Not production-ready. Authentication, role-based access control, and production hardening would be required before real-world use.
 
-## Demonstration
+Portfolio learning project, not paid client work.
 
-See the `screenshots` folder for workflow screenshots and CRM query examples.
+The workflow, SQL, and JavaScript code are not included in this repository. This README documents the design and the screenshots below show the prototype.
+
+## Screenshots
+
+![CRM workflow overview](01-crm-workflow-overview.png.png)
+
+![CRM workflow screenshot](Screenshot%202026-11-23%20194028.png)
+
+![CRM query example](crm3.png.png)
+
+![CRM query example](crm4.png.png)
+
+## Author
+
+**Sunday Ajise**
+
+AI Automation Developer | IT Support & Cybersecurity Fundamentals
+
+- LinkedIn: https://www.linkedin.com/in/sunday-ajise-780738135/
+- Portfolio: https://sites.google.com/view/ai-automation-hub/home
